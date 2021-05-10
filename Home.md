@@ -1,1 +1,1 @@
-Welcome to the SQL_TESTS wiki!
+Welcome to the SQL_DEV wiki!
